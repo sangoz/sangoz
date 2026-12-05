@@ -36,5 +36,7 @@ Nếu bạn muốn trao đổi về công việc, dự án hoặc chỉ đơn gi
 * ✉️ **Email:** [nhhs1509@gmail.com]
 * 💼 **LinkedIn:** [https://www.linkedin.com/in/h%E1%BB%AFu-ho%C3%A0ng-sang-nguy%E1%BB%85n-0493932a0/]
 
+https://drive.google.com/file/d/19POc7ld6S5EyRH0LN8oHYqm8BxUbr2lj/view?usp=drivesdk
+
 ---
 ⭐️ *Cảm ơn bạn đã ghé thăm profile của tôi!*
